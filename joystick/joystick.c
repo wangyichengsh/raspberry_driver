@@ -84,7 +84,6 @@ static int __init joystick_init(void){
 
 static void __exit joystick_exit(void){
 	input_unregister_device(joystick->input);	
-	input_free_device(joystick->input);
 	i2c_put_adapter(joystick->adapter);
 	kfree(joystick);
 	joystick = NULL;
